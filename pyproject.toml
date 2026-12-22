@@ -60,6 +60,7 @@ python_version = "3.11"
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "--cov=uptime_lite --cov-report=term-missing"
+markers = ["integration: tests that exercise components together using local resources"]
 
 [tool.coverage.run]
 branch = true
